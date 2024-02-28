@@ -14,10 +14,10 @@ For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the 
 
 Along with the resource, several meta-data files will be generated and added to the jar.
 
- * Manifest
- * Bootlace Layers layers.ini
- * Graal Native Image
- * Maven
+ * [Manifest](#manifest)
+ * [Bootlace Layers](#bootlace-layers)
+ * [Graal Native Image](#graal-native-image)
+ * [Maven](#maven)
 
 ### Manifest
 
