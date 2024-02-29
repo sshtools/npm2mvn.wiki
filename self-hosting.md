@@ -6,7 +6,7 @@ This page describes how to install and configure your own Npm2Mvn proxy. The ser
 
 Get an installer for your operating system from the [Releases](https://github.com/sshtools/npm2mvn/releases) page.
 
-* Note, the releases page will only contain major versions. You should also use the built-in updater to get access to point releases or developer builds. See [Updating](#updating) below.
+**Note, the releases page will only contain major versions. You should also use the built-in updater to get access to point releases or developer builds. See [Updating](#updating) below.**
 
 ## Installation
 
