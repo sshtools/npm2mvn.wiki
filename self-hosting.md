@@ -48,7 +48,7 @@ Configuration is achieved by editing `npm2mvn.vmoptions`.
 -DaccessLogs=logs
 
 # Where SSL keystore is located
--Dkeystore=ssl/keystore
+-DkeystoreFile=ssl/keystore
 
 # The password for the keystore
 #-DkeystorePassword=changeit
@@ -92,7 +92,7 @@ To enable HTTPS support, you must first enable the `httpsPort` option. Edit `npm
 
 Next to you need to import your certificate into the keystore using the Java's [keytool](https://docs.oracle.com/en/java/javase/11/tools/keytool.html#GUID-5990A2E4-78E3-47B7-AE75-6D1826259549) command. You can find the `keytool` command installed along with Npm2Mvn in the `jre/bin` directory.
 
-By default, Npm2Mvn expects the `keystore` to exist at `$HOME/.keystore`, and the password of the store and key to be *changeit*. If you need to change any of these, alter `npm2mvn.vmoption` to suit.
+By default, Npm2Mvn expects the `keystoreFile` to exist at `$HOME/.keystore`, and the password of the store and key to be *changeit*. If you need to change any of these, alter `npm2mvn.vmoption` to suite.
 
 Once configured, and with the certificate imported to the keystore, you can restart the service and HTTPS should now be working on your chosen port.
 
