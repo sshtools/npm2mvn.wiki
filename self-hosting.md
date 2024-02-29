@@ -57,7 +57,20 @@ These should all be self explanatory. If you make any changes the service must b
 
 _Note, there is also a `npm2mvnc.vmoptions` file, this used for the [console variant](#running-in-the-foreground) of the server used for troubleshooting._
 
+## Home Page Customisation
+
+Npm2Mvn can also serve any static resources such as CSS, Javascript or images, as well as a single templated `index.html` page. The HTML template uses our own [TinyTemplate](https://github.com/sshtools/tinytemplate), and supports the variable replacements detailed below.
+
+To use this, drop your files in the *webResources* directory, which by default is `web/live`. You can also find the default sample site in `web/sample` which may be copied to `web/live` to get you started.
+
+| Variable     | Description            |
+|--------------|------------------------|
+| serverUrl    | The address of the page being displayed in the browser, from the client's perspective. |
+| groupId      | The configured groupId, will normally be *npm* |
+
 ## Maintenance
+
+The server should look after itself for the most part, but there are some things you should be aware of.
 
 ### The Cache 
 
