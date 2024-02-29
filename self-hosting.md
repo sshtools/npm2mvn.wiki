@@ -45,28 +45,7 @@ Configuration is achieved by editing `npm2mvn.vmoptions`.
 -DwebResources=web/live
 
 # Where access logs will be stores
--DaccessLogs=logs# Lines starting with a '#' are commented out. 
-
-# Port for Http requests. Defaults to 9080
-#-Dport=9080
-
-# Address to listen on, defaults to localhost. 
-#
--DbindAddress=0.0.0.0
-
-# Where web resources (the mini home page) are found
--DwebResources=web/live
-
-# Where access logs will be stores
 -DaccessLogs=logs
-
-# It is recommended the options below are not changed unless you have special requirements
-
-# The path prefix for all requests
-#-Dpath=/some/path
-
-# The group id to use for all transformed packages
-#-DgroupId=npm
 ```
 
 ## Maintenance
