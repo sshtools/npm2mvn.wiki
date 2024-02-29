@@ -37,7 +37,7 @@ X-NPM-Version: 5.3.1
 
 ### Locator
 
-The locator file `LOCATOR.npm.bootstrap.NPM2MVN` can be used to find the full resource path given just the groupId and artifactId of a package. The file contains a single plain text line with same value as `X-NPM-Resources`, in the case of our example `npm/bootstrap/5.3.1`. You can then uses Javas `ClassLoader.getResources("META-INF/LOCATOR.npm.bootstrap.NPM2MVN")` to find the actual resource path for a known package without having to scan the manifests. Note, if you have multiple versions of a particular package, it is up to you to resolve this situation in your own way.
+The locator file `LOCATOR.npm.bootstrap.properties` can be used to find the full resource path given just the groupId and artifactId of a package. The file contains a property set with the values `resources` (same value as `X-NPM-Resources`), and `version` (same value as `X-NPM-Version`). You can then uses Javas `ClassLoader.getResources("META-INF/LOCATOR.npm.bootstrap.properties` to find the actual resource path for a known package without having to scan the manifests. Note, if you have multiple versions of a particular package, it is up to you to resolve this situation in your own way.
 
 ### Bootlace Layers
 
