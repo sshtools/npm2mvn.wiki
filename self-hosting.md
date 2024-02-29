@@ -32,8 +32,11 @@ Configuration is achieved by editing `npm2mvn.vmoptions`.
 ```properties
 # Lines starting with a '#' are commented out. 
 
-# Port for Http requests. Defaults to 9080
--Dport=9080
+# Port for Http requests. Defaults to 9080 if no https portt
+#-DhttpPort=80
+
+# Port for Http requests.
+#-DhttpsPort=443
 
 # Address to listen on, defaults to localhost. 
 -DbindAddress=0.0.0.0
