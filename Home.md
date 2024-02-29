@@ -1,5 +1,7 @@
 Welcome to the npm2mvn wiki!
 
- * [The anatomy of an npm2mvn package](anatomy)
- * Integrating with Spring Web
- * Integrating with Servlets
+ * [Adding Npm Packages To Your Java Projects](usage)
+ * [Hosting Your Own Npm2Mvn Proxy](self-hosting)
+ * [The Anatomy Of An Npm2Mvn Package](anatomy)
+ * [Integrating With Spring Web](spring-web)
+ * [Integrating With Servlets](servlets)
