@@ -10,7 +10,7 @@ All of the resources included in the original package will be placed in the jar 
 
 For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the path `css/bootstrap.css`, then then Npm2Mvn package will make that resource available at the path `/npm/bootstrap/5.3.1/css/boostrap.css`.
 
-You can only the full resource path from a particular artifact by inspecting its MANIFEST.MF for the `X-NPM-Resources` key.
+You can obtain the full resource path from a particular artifact by inspecting its MANIFEST.MF for the `X-NPM-Resources` key.
 
 ## Meta-Data
 
