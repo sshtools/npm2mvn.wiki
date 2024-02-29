@@ -10,7 +10,11 @@ _Note, the releases page will only contain major versions. You should also use t
 
 ## Installation
 
-For all operating systems, you simple run the installer as you would any other application. For example, on Windows, just double click the downloaded installer and follow the prompts.
+For all operating systems, you simply run the installer as you would any other application.
+
+ * On Windows, just double click the downloaded installer and follow the prompts.
+ * On Linux, after downloading make the installer executable before executing. Then either run from your file manager or use a terminal to executed the installer directly.
+ * On Mac OS, just double click the package and follow the prompts.
 
 The installer can also be run from the command line, e.g. on a remote server over SSH, and supports a number of options. 
 
@@ -22,6 +26,48 @@ The installer can also be run from the command line, e.g. on a remote server ove
 When installation is complete, a new system service will be running listening on port 9080. To test the server, point you browser to http://localhost:9080. The service will also be configured to start on boot.
 
 ## Configuration
+
+Configuration is achieved by editing `npm2mvn.vmoptions`. 
+
+```properties
+# Lines starting with a '#' are commented out. 
+
+# Port for Http requests. Defaults to 9080
+-Dport=9080
+
+# Address to listen on, defaults to localhost. 
+-DbindAddress=0.0.0.0
+
+# The group id to use for all transformed packages
+#-DgroupId=npm
+
+# Where web resources (the mini home page) are found
+-DwebResources=web/live
+
+# Where access logs will be stores
+-DaccessLogs=logs# Lines starting with a '#' are commented out. 
+
+# Port for Http requests. Defaults to 9080
+#-Dport=9080
+
+# Address to listen on, defaults to localhost. 
+#
+-DbindAddress=0.0.0.0
+
+# Where web resources (the mini home page) are found
+-DwebResources=web/live
+
+# Where access logs will be stores
+-DaccessLogs=logs
+
+# It is recommended the options below are not changed unless you have special requirements
+
+# The path prefix for all requests
+#-Dpath=/some/path
+
+# The group id to use for all transformed packages
+#-DgroupId=npm
+```
 
 ## Maintenance
 
