@@ -74,6 +74,10 @@ To use this, drop your files in the *webResources* directory, which by default i
 | serverUrl    | The address of the page being displayed in the browser, from the client's perspective. |
 | groupId      | The configured groupId, will normally be *npm* |
 
+## SSL
+
+TODO
+
 ## Maintenance
 
 The server should look after itself for the most part, but there are some things you should be aware of.
