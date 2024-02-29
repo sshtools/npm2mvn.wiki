@@ -53,6 +53,10 @@ Configuration is achieved by editing `npm2mvn.vmoptions`.
 #-DgroupId=npm
 ```
 
+These should all be self explanatory. If you make any changes the service must be restarted.
+
+_Note, there is also a `npm2mvnc.vmoptions` file, this used for the [console variant](#running-in-the-foreground) of the server used for troubleshooting._
+
 ## Maintenance
 
 ### The Cache 
@@ -62,6 +66,12 @@ TODO
 ### Updating
 
 TODO
+
+### Running In The Foreground
+
+You may wish to the run service in foreground mode for troubleshooting purposes. Make sure the service is shutdown, and then simply run `npm2mvnc` (or `npm2mvnc.exe` on Windows). 
+
+Instead of logging to the `logs` directory, and output will appear on the console.
 
 ## Logging
 
