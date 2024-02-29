@@ -46,6 +46,9 @@ Configuration is achieved by editing `npm2mvn.vmoptions`.
 
 # It is recommended the options below are not changed unless you have special requirements
 
+# The cache directory. Defaults to $HOME/.m2/npm2mvn/cache
+#-DcacheDir=/some/path
+
 # The path prefix for all requests
 #-Dpath=/some/path
 
@@ -74,7 +77,9 @@ The server should look after itself for the most part, but there are some things
 
 ### The Cache 
 
-TODO
+To reduce bandwidth costs and aid performance, transformed Npm packages will be cached, along with other data useful for support a Maven repository layer such as hashes and pom files. 
+
+There is currently no automatic cleaning of this cache, so in the meantime you should monitor the *cacheDir* location for disk usage. By default, this will be `$HOME/.m2/npm2mvn/cache`. 
 
 ### Updating
 
