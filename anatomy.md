@@ -8,7 +8,9 @@ The following paragraphs use the package [bootstrap@v5.3.1](https://www.npmjs.co
 
 All of the resources included in the original package will be placed in the jar under a fixed prefix. This allows multiple versions of multiple Npm packages to be available to the Jvm via the classpath or module path.
 
-For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the path `css/bootstrap.css`, then then Npm2Mvn package will make that resource available at the path `/frameworks/web/npm/bootstrap/5.3.1/css/boostrap.css`.
+For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the path `css/bootstrap.css`, then then Npm2Mvn package will make that resource available at the path `/npm/bootstrap/5.3.1/css/boostrap.css`.
+
+You can only the full resource path from a particular artifact by inspecting its MANIFEST.MF for the `X-NPM-Resources` key.
 
 ## Meta-Data
 
@@ -21,14 +23,15 @@ Along with the resource, several meta-data files will be generated and added to 
 
 ### Manifest
 
-The path `META-INF/MANIFEST.MF` is a standard Java meta-data file, and contains the name and version of the module.
+The path `META-INF/MANIFEST.MF` is a standard Java meta-data file, and contains a generate `Automatic-Module-Name` for JPMS, and some extension fields containing the names, version, and resource paths of the transformed NPM package.
 
 ```
 Manifest-Version: 1.0
 Automatic-Module-Name: npm.bootstrap
-X-Bootlace-NPM: npm.bootstrap
-X-Bootlace-NPM-GAV: npm:bootstrap:5.3.1
-X-Bootlace-NPM-Version: 5.3.1
+X-NPM-Resources:  npm/bootstrap/5.3.1
+X-NPM: npm.bootstrap
+X-NPM-GAV: npm:bootstrap:5.3.1
+X-NPM-Version: 5.3.1
 ```
 
 ### Bootlace Layers
