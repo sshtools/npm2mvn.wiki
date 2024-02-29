@@ -74,9 +74,15 @@ To use this, drop your files in the *webResources* directory, which by default i
 | serverUrl    | The address of the page being displayed in the browser, from the client's perspective. |
 | groupId      | The configured groupId, will normally be *npm* |
 
-## SSL
+## HTTPS
 
-TODO
+To enable HTTPS support, you must first enable the `httpsPort` option. Edit `npm2mvn.vmoptions` and un-comment the option, altering the port from the default 443 to suit your needs.
+
+Next to you need to import your certificate into the keystore using the Java's [keytool](https://docs.oracle.com/en/java/javase/11/tools/keytool.html#GUID-5990A2E4-78E3-47B7-AE75-6D1826259549) command. 
+
+By default, Npm2Mvn expects the `keystore` to exist at `$HOME/.keystore`, and the password of the store and key to be *changeit*. If you need to change any of these, alter `npm2mvn.vmoption` to suit.
+
+Once configured, and with the certificate imported to the keystore, you can restart the service and HTTPS should now be working on your chosen port.
 
 ## Maintenance
 
