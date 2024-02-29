@@ -23,7 +23,7 @@ Along with the resource, several meta-data files will be generated and added to 
 
 ### Manifest
 
-The path `META-INF/MANIFEST.MF` is a standard Java meta-data file, and contains a generate `Automatic-Module-Name` for JPMS, and some extension fields containing the names, version, and resource paths of the transformed NPM package.
+The path `META-INF/MANIFEST.MF` is a standard Java meta-data file, and contains a generated `Automatic-Module-Name` for JPMS, and some extension fields containing the names, version, and resource paths of the transformed NPM package.
 
 ```
 Manifest-Version: 1.0
