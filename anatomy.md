@@ -4,11 +4,24 @@ When Npm2Mvn downloads a package from [Npm](https://www.npmjs.com), it will tran
 
 The following paragraphs use the package [bootstrap@v5.3.1](https://www.npmjs.com/package/bootstrap/v/5.3.1) for all examples.
 
+## Package Name to GAV
+
+Npm [packages](https://docs.npmjs.com/cli/v6/configuring-npm/package-json) are referred to by their name and version, and optionally a [scope](https://docs.npmjs.com/cli/v6/using-npm/scope). Maven artifacts are referred to by their [GAV](https://maven.apache.org/guides/mini/guide-naming-conventions.html), or Group, Artifact and Version. 
+
+Npm2Mvn translates the names thusly. 
+
+  * If the Npm package has no scope, the `groupId` will be `npm`. 
+  * If the Npm package does have a scope, the `groupId` will be `npm.<scope>`.
+  * The Npm package name will be the `artifactId`.
+  * The Npm version will be the `version`.
+
 ## Resource
 
 All of the resources included in the original package will be placed in the jar under a fixed prefix. This allows multiple versions of multiple Npm packages to be available to the Jvm via the classpath or module path.
 
-For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the path `css/bootstrap.css`, then then Npm2Mvn package will make that resource available at the path `/npm/bootstrap/5.3.1/css/boostrap.css`.
+For example, if the Npm package `bootstrap@v5.3.1` contains a resource with the path `css/bootstrap.css`, then then Npm2Mvn package will make that resource available at the path `/npm2mvn/npm/bootstrap/5.3.1/css/boostrap.css`.
+
+If an Npm package has an scope, then that will be reflected in the groupId in the path. For example, the Npm packages `@fortawesome/fontawesome-free` would be available at the path `/npm2mvn/npm.fortawesome/fontawesome-free/....`.
 
 You can obtain the full resource path from a particular artifact by inspecting its MANIFEST.MF for the `X-NPM-Resources` key.
 
