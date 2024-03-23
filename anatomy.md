@@ -51,13 +51,13 @@ X-NPM-Version: 5.3.1
 
 ### Locator
 
-The locator file `LOCATOR.npm.bootstrap.properties` can be used to find the full resource path given just the groupId and artifactId of a package. The file contains a property set with the values such as `resources` (same value as `X-NPM-Resources`), and `version` (same value as `X-NPM-Version`). You can then uses Javas `ClassLoader.getResources("META-INF/LOCATOR.npm.bootstrap.properties` to find the actual resource path for a known package without having to scan the manifests. Note, if you have multiple versions of a particular package, it is up to you to resolve this situation in your own way.
+The locator file `LOCATOR.npm.bootstrap.properties` can be used to find the full resource path given just the groupId and artifactId of a package. The file contains a property set with the values such as `resource` (same value as `X-NPM-Resources`), and `version` (same value as `X-NPM-Version`). You can then uses Javas `ClassLoader.getResources("META-INF/LOCATOR.npm.bootstrap.properties` to find the actual resource path for a known package without having to scan the manifests. Note, if you have multiple versions of a particular package, it is up to you to resolve this situation in your own way.
 
 This file *may* also contain other information from the current `version` node of the packages `packages.json` file. This includes `main`, `sass`, `style` and `type`. These may be used to obtain the primary resources for this module. 
 
 ### Catalogue
 
-The file `META-INF\CATALOGUE.npm.bootstrap.list` lists the relative paths of all the package resources contained within. This path, combined with the `resources` path from the locator will give the full path for any individual resource.
+The file `META-INF\CATALOGUE.npm.bootstrap.list` lists the relative paths of all the package resources contained within. This path, combined with the `resource` path from the locator will give the full path for any individual resource.
 
 ### Packages
 
