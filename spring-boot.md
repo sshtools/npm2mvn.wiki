@@ -1,4 +1,4 @@
-# npm2mvn — Using NPM Packages as Maven Dependencies
+# npm2mvn — Using NPM Packages as Maven Dependencies in Spring Boot
 
 ## Overview
 
